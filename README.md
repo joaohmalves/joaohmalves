@@ -29,20 +29,21 @@ I'm currently working at NiCE, São Paulo, and always studying and expanding my 
 <br>
 <br>
 
-## 💻 Tech stack
+## 💻 Tech Stack
 
-![HTML Logo](/images/html5.svg)
-![CSS Logo](/images/css3.svg)
-![Javascript Logo](/images/javascript.svg)
-![ReactJS Logo](/images/reactjs.svg)
-![NextJS Logo](/images/nextjs.svg)
-![Typescript Logo](/images/typescript.svg)
-![React-Native Logo](/images/react-native.svg)
-![Java Logo](/images/java.svg)
-![Spring Logo](/images/spring-boot.svg)
-![Docker Logo](/images/docker.svg)
-![K8 Logo](/images/kubernetes.svg)
-
+<p align="left">
+  <img src="/images/html5.svg" width="40" alt="HTML Logo" />
+  <img src="/images/css3.svg" width="40" alt="CSS Logo" />
+  <img src="/images/javascript.svg" width="40" alt="JavaScript Logo" />
+  <img src="/images/reactjs.svg" width="40" alt="ReactJS Logo" />
+  <img src="/images/nextjs.svg" width="40" alt="NextJS Logo" />
+  <img src="/images/typescript.svg" width="40" alt="TypeScript Logo" />
+  <img src="/images/react-native.svg" width="40" alt="React Native Logo" />
+  <img src="/images/java.svg" width="40" alt="Java Logo" />
+  <img src="/images/spring_Boot.svg" width="40" height="40" alt="Spring Boot Logo" />
+  <img src="/images/docker.svg" width="40" height="40" alt="Docker Logo" />
+  <img src="/images/kubernetes.svg" width="40" height="40" alt="Kubernetes Logo" />
+</p>
 
 
 ---
