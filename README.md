@@ -39,7 +39,7 @@ I'm currently working at NiCE, São Paulo, and always studying and expanding my 
   <img src="/images/nextjs.svg" width="40" alt="NextJS Logo" />
   <img src="/images/typescript.svg" width="40" alt="TypeScript Logo" />
   <img src="/images/react-native.svg" width="40" alt="React Native Logo" />
-  <img src="/images/java.svg" alt="Java Logo" />
+  <img src="/images/java.svg"  width="40" alt="Java Logo" />
   <img src="/images/spring_Boot.svg" width="40" height="40" alt="Spring Boot Logo" />
   <img src="/images/docker.svg" width="40" height="40" alt="Docker Logo" />
   <img src="/images/kubernetes.svg" width="40" height="40" alt="Kubernetes Logo" />
